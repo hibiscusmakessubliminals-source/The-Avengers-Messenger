@@ -1,0 +1,7 @@
+MESSAGE REPLY FIX
+
+The chat now has a built-in local character-reply fallback. If the hosted AI service is out of credits, rate-limited, unavailable, or returns an unusable response, messages still receive in-character replies instead of the generic failure notice.
+
+The original AI-powered replies remain enabled when the service is available. The fallback does not require an API key or paid AI credits.
+
+To apply this to the live Replit deployment, replace the project files with this updated project and restart/redeploy the app. This archive does not automatically publish changes to your Replit workspace.
